@@ -1,2 +1,2 @@
-## Vue
+### Vue
 * [[Vue State Management]]
